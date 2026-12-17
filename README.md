@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="image.png" width="400" alt="Aperçu de l'application">
+</div>
+
 # Nettoyage clavier
 
 Petite app macOS qui désactive le clavier pendant une durée choisie, pour le nettoyer sans taper n'importe quoi. La souris et le trackpad restent actifs : un clic suffit pour déverrouiller.
